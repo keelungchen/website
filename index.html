@@ -1052,10 +1052,11 @@
 <!-- ── HERO 首頁大標題 ── -->
 <section id="hero">
   <div class="hero-bg" id="heroBg">
-    <!-- 🎬 影片 | 替換 hero.webm 和 hero.mp4 為你的實際影片檔名 -->
-    <video autoplay muted loop playsinline poster="images/hero_poster.jpg">
-      <source src="images/hero.webm" type="video/webm">
-      <source src="images/hero.mp4" type="video/mp4">
+    <!-- 🎬 影片 | 替換 hero.webm 和 hero.mp4 為你的實際影片檔名（注意：用 data-src，不是 src） -->
+    <!-- 影片在頁面其他內容載入完成後才開始下載；開啟「減少動態效果」或「省流量」的訪客只會看到封面圖 -->
+    <video id="heroVideo" autoplay muted loop playsinline preload="none" poster="images/hero_poster.jpg">
+      <source data-src="images/hero.webm" type="video/webm">
+      <source data-src="images/hero.mp4" type="video/mp4">
     </video>
   </div>
   <div class="hero-overlay"></div>
@@ -1258,7 +1259,7 @@
         <div class="pub-meta">
           <strong>Chen, G.-Y.</strong>, et al. (2025). <em>The American Naturalist</em>, 205(6).
         </div>
-        <a href="https://doi.org/10.1086/735482" target="_blank" class="pub-link">DOI →</a>
+        <a href="https://doi.org/10.1086/735482" target="_blank" rel="noopener" class="pub-link">DOI →</a>
       </div>
 
       <!-- 2025 — Methods in Ecology and Evolution (habtools) -->
@@ -1269,7 +1270,7 @@
         <div class="pub-meta">
           Schiettekatte, N.M.D., Asbury, M., <strong>Chen, G.-Y.</strong>, Dornelas, M., Reichert, J., Torres-Pulliza, D., Zawada, K., &amp; Madin, J.S. (2025). <em>Methods in Ecology and Evolution</em>, 16(5), 895–903.
         </div>
-        <a href="https://doi.org/10.1111/2041-210X.70027" target="_blank" class="pub-link">DOI →</a>
+        <a href="https://doi.org/10.1111/2041-210X.70027" target="_blank" rel="noopener" class="pub-link">DOI →</a>
       </div>
 
       <!-- 2025 — Coral Reefs (McRae et al.) -->
@@ -1280,7 +1281,7 @@
         <div class="pub-meta">
           McRae, C.J., Holloway, N.H., <strong>Chen, G.K.</strong>, Connelly, M.T., Chen, H.-K., Ye, Z.-M., Chancellor, K.S., Chang, Y.-C., Jiang, M.-Q., Lam, K.W., Qiu, Y.-T., Fan, T.-Y., &amp; Sandin, S.A. (2025). <em>Coral Reefs</em>, 44(1), 31–47.
         </div>
-        <a href="https://doi.org/10.1007/s00338-024-02582-w" target="_blank" class="pub-link">DOI →</a>
+        <a href="https://doi.org/10.1007/s00338-024-02582-w" target="_blank" rel="noopener" class="pub-link">DOI →</a>
       </div>
 
       <!-- 2025 — BioRxiv (Madin et al.) -->
@@ -1291,7 +1292,7 @@
         <div class="pub-meta">
           Madin, J.S., Oliver, T., McWilliam, M., Asbury, M., Baird, A., <strong>Chen, G.K.</strong>, et al. (2025). <em>BioRxiv</em>, 2025.10.21.683544.
         </div>
-        <a href="https://doi.org/10.1101/2025.10.21.683544" target="_blank" class="pub-link">DOI →</a>
+        <a href="https://doi.org/10.1101/2025.10.21.683544" target="_blank" rel="noopener" class="pub-link">DOI →</a>
       </div>
 
       <!-- 2023 — Diversity (Lam et al.) -->
@@ -1302,7 +1303,7 @@
         <div class="pub-meta">
           Lam, K.W., McRae, C.J., Zhang, X.C., Ye, Z.M., Qiu, Y.T., Jiang, M.Q., Cheng, T.H., <strong>Chen, G.K.</strong>, &amp; Fan, T.Y. (2023). <em>Diversity</em>, 15(2), 218.
         </div>
-        <a href="https://doi.org/10.3390/d15020218" target="_blank" class="pub-link">DOI →</a>
+        <a href="https://doi.org/10.3390/d15020218" target="_blank" rel="noopener" class="pub-link">DOI →</a>
       </div>
 
       <!-- 2021 — Marine Pollution Bulletin -->
@@ -1313,7 +1314,7 @@
         <div class="pub-meta">
           <strong>Chen, G.K.</strong>, &amp; Dai, C.F. (2021). <em>Marine Pollution Bulletin</em>, 173, 113032.
         </div>
-        <a href="https://doi.org/10.1016/j.marpolbul.2021.113032" target="_blank" class="pub-link">DOI →</a>
+        <a href="https://doi.org/10.1016/j.marpolbul.2021.113032" target="_blank" rel="noopener" class="pub-link">DOI →</a>
       </div>
 
       <!-- 2020 — Marine Research -->
@@ -1324,7 +1325,7 @@
         <div class="pub-meta">
           <strong>Chen, G.Y.</strong>, &amp; Dai, C.F. (2020). <em>Marine Research（海洋研究）</em>, 109–118.
         </div>
-        <a href="https://marres.namr.gov.tw/download/Quantification-and-Analysis-of-3D-Structure-of-Coral-Reefs.pdf" target="_blank" class="pub-link">Link →</a>
+        <a href="https://marres.namr.gov.tw/download/Quantification-and-Analysis-of-3D-Structure-of-Coral-Reefs.pdf" target="_blank" rel="noopener" class="pub-link">Link →</a>
       </div>
 
       <!-- 2020 — 碩士論文 Master's Thesis -->
@@ -1335,7 +1336,7 @@
         <div class="pub-meta">
           <strong>陳冠言</strong>（2020）。碩士論文，國立臺灣大學海洋研究所，1–59。
         </div>
-        <a href="https://doi.org/10.6342/NTU202001754" target="_blank" class="pub-link">Link →</a>
+        <a href="https://doi.org/10.6342/NTU202001754" target="_blank" rel="noopener" class="pub-link">Link →</a>
       </div>
 
     </div>
@@ -1352,7 +1353,7 @@
         <div class="pub-meta">
           <strong>陳冠言</strong>（2024年11月）。<em>聯合報 琅琅悅讀｜夏威夷小島日記</em>。
         </div>
-        <a href="https://reading.udn.com/read/story/7049/8406959" target="_blank" class="pub-link">閱讀全文 Read More →</a>
+        <a href="https://reading.udn.com/read/story/7049/8406959" target="_blank" rel="noopener" class="pub-link">閱讀全文 Read More →</a>
       </div>
 
       <div class="pub-item pop fade-up">
@@ -1362,7 +1363,7 @@
         <div class="pub-meta">
           <strong>陳冠言</strong>（2024年9月）。<em>聯合報 琅琅悅讀｜夏威夷小島日記</em>。
         </div>
-        <a href="https://reading.udn.com/read/story/7049/8201941" target="_blank" class="pub-link">閱讀全文 Read More →</a>
+        <a href="https://reading.udn.com/read/story/7049/8201941" target="_blank" rel="noopener" class="pub-link">閱讀全文 Read More →</a>
       </div>
 
       <div class="pub-item pop fade-up">
@@ -1372,7 +1373,7 @@
         <div class="pub-meta">
           <strong>陳冠言</strong>（2024年5月）。<em>聯合報 琅琅悅讀｜夏威夷小島日記</em>。
         </div>
-        <a href="https://udn.com/news/story/7272/7955930" target="_blank" class="pub-link">閱讀全文 Read More →</a>
+        <a href="https://udn.com/news/story/7272/7955930" target="_blank" rel="noopener" class="pub-link">閱讀全文 Read More →</a>
       </div>
 
       <div class="pub-item pop fade-up">
@@ -1382,7 +1383,7 @@
         <div class="pub-meta">
           <strong>陳冠言</strong>（2024年3月）。<em>聯合報 琅琅悅讀｜夏威夷小島日記</em>。
         </div>
-        <a href="https://reading.udn.com/read/story/7049/7751425" target="_blank" class="pub-link">閱讀全文 Read More →</a>
+        <a href="https://reading.udn.com/read/story/7049/7751425" target="_blank" rel="noopener" class="pub-link">閱讀全文 Read More →</a>
       </div>
 
       <div class="pub-item pop fade-up">
@@ -1392,7 +1393,7 @@
         <div class="pub-meta">
           <strong>陳冠言</strong>（2024年1月）。<em>聯合報 琅琅悅讀｜夏威夷小島日記</em>。
         </div>
-        <a href="https://reading.udn.com/read/story/7049/7694106" target="_blank" class="pub-link">閱讀全文 Read More →</a>
+        <a href="https://reading.udn.com/read/story/7049/7694106" target="_blank" rel="noopener" class="pub-link">閱讀全文 Read More →</a>
       </div>
 
       <div class="pub-item pop fade-up">
@@ -1402,9 +1403,9 @@
         <div class="pub-meta">
           <strong>陳冠言</strong>（2023年8月）。<em>自由時報 自由評論網</em>；<em>BlueTrend 藍色脈動</em>（轉載）。
         </div>
-        <a href="https://talk.ltn.com.tw/article/breakingnews/4397123" target="_blank" class="pub-link">自由時報 →</a>
+        <a href="https://talk.ltn.com.tw/article/breakingnews/4397123" target="_blank" rel="noopener" class="pub-link">自由時報 →</a>
         &nbsp;&nbsp;
-        <a href="https://bluetrend.media/keelung-dawulun-beach-accident/" target="_blank" class="pub-link">BlueTrend →</a>
+        <a href="https://bluetrend.media/keelung-dawulun-beach-accident/" target="_blank" rel="noopener" class="pub-link">BlueTrend →</a>
       </div>
 
       <div class="pub-item pop fade-up">
@@ -1414,7 +1415,7 @@
         <div class="pub-meta">
           <strong>陳冠言</strong>（2020年2月）。<em>科學月刊</em>，第 602 期。
         </div>
-        <a href="https://www.scimonth.com.tw/archives/3606" target="_blank" class="pub-link">閱讀全文 Read More →</a>
+        <a href="https://www.scimonth.com.tw/archives/3606" target="_blank" rel="noopener" class="pub-link">閱讀全文 Read More →</a>
       </div>
 
       <div class="pub-item pop fade-up">
@@ -1424,7 +1425,7 @@
         <div class="pub-meta">
           <strong>陳冠言</strong>（2019年7月）。<em>科技報導</em>，第 451 期。
         </div>
-        <a href="https://www.scimonth.com.tw/archives/207" target="_blank" class="pub-link">閱讀全文 Read More →</a>
+        <a href="https://www.scimonth.com.tw/archives/207" target="_blank" rel="noopener" class="pub-link">閱讀全文 Read More →</a>
       </div>
 
     </div>
@@ -1584,25 +1585,51 @@
 <!-- ── SCRIPTS ── -->
 <script src="photo-registry.js"></script>
 <script>
-  // Navbar scroll effect
+  // Hero video — start downloading only after the rest of the page has loaded,
+  // and skip it entirely (poster image only) for reduced-motion or data-saver visitors
+  (function () {
+    const video = document.getElementById('heroVideo');
+    if (!video) return;
+    const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const saveData = navigator.connection && navigator.connection.saveData;
+    if (reduceMotion || saveData) return;
+    function startHeroVideo() {
+      video.querySelectorAll('source[data-src]').forEach(s => { s.src = s.dataset.src; });
+      video.load();
+      const p = video.play();
+      if (p && p.catch) p.catch(() => {}); // autoplay blocked → poster stays visible
+    }
+    if (document.readyState === 'complete') startHeroVideo();
+    else window.addEventListener('load', startHeroVideo, { once: true });
+  })();
+
+  // Navbar scroll effect — throttled to one update per animation frame
   const navbar = document.getElementById('navbar');
-  window.addEventListener('scroll', () => {
-    navbar.classList.toggle('scrolled', window.scrollY > 50);
-    // Parallax hero
-    const heroBg = document.getElementById('heroBg');
-    heroBg.style.transform = `scale(1.04) translateY(${window.scrollY * 0.25}px)`;
-    // Active nav link
-    const sections = ['about','research','publications','photos','contact'];
+  const heroEl = document.getElementById('hero');
+  const heroBg = document.getElementById('heroBg');
+  const navSections = ['about','research','publications','photos','contact']
+    .map(id => document.getElementById(id)).filter(Boolean);
+  const navLinks = Array.from(document.querySelectorAll('.nav-link'));
+  let scrollTicking = false;
+
+  function onScrollFrame() {
+    scrollTicking = false;
+    const y = window.scrollY;
+    // Read layout first…
+    const heroH = heroEl.offsetHeight;
     let current = '';
-    sections.forEach(id => {
-      const el = document.getElementById(id);
-      if (el && window.scrollY >= el.offsetTop - 100) current = id;
+    navSections.forEach(el => { if (y >= el.offsetTop - 100) current = el.id; });
+    // …then write, so the browser never has to re-layout mid-frame
+    navbar.classList.toggle('scrolled', y > 50);
+    if (y < heroH) heroBg.style.transform = `scale(1.04) translateY(${y * 0.25}px)`; // parallax only while hero is visible
+    navLinks.forEach(link => {
+      link.classList.toggle('active', link.getAttribute('href').replace('#','') === current);
     });
-    document.querySelectorAll('.nav-link').forEach(link => {
-      const href = link.getAttribute('href').replace('#','');
-      link.classList.toggle('active', href === current);
-    });
-  });
+  }
+
+  window.addEventListener('scroll', () => {
+    if (!scrollTicking) { scrollTicking = true; requestAnimationFrame(onScrollFrame); }
+  }, { passive: true });
 
   // Tabs
   function switchTab(group, id, btn) {

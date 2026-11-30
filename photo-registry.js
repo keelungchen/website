@@ -305,9 +305,10 @@ function renderGallery() {
     const lbIndex = LIGHTBOX_PHOTOS.findIndex(p => p.file === entry.file);
     div.setAttribute('data-index', lbIndex >= 0 ? lbIndex : i);
     div.onclick = function () { openLightbox(this); };
+    // loading="lazy"：照片牆在頁面下方，捲到附近才下載，不拖慢首頁開啟速度
     div.innerHTML =
-      '<img class="img-a active" src="images/' + entry.file + '" alt="' + (info.caption || '') + '" />' +
-      '<img class="img-b" src="images/' + entry.file + '" alt="' + (info.caption || '') + '" />' +
+      '<img class="img-a active" src="images/' + entry.file + '" alt="' + (info.caption || '') + '" loading="lazy" decoding="async" />' +
+      '<img class="img-b" src="images/' + entry.file + '" alt="' + (info.caption || '') + '" loading="lazy" decoding="async" />' +
       '<div class="photo-caption">' + info.caption + '</div>';
 
     grid.appendChild(div);
@@ -333,7 +334,24 @@ function startGalleryCycle() {
   // 追蹤目前所有格子正在顯示的照片，避免重複
   var activeFiles = new Set(states.map(function(s) { return s.currentFile; }));
 
+  // 只在照片牆出現在畫面上、且分頁在前景時輪播，避免在背景持續下載照片
+  var timer = null;
+  var inView = false;
+
+  function stopCycle() {
+    clearTimeout(timer);
+    timer = null;
+  }
+
+  function resumeCycle(delay) {
+    if (timer || !inView || document.hidden) return;
+    timer = setTimeout(cycleOne, delay);
+  }
+
   function cycleOne() {
+    timer = null;
+    if (!inView || document.hidden) return;
+
     // 隨機挑一個格子
     var s = states[Math.floor(Math.random() * states.length)];
 
@@ -379,11 +397,24 @@ function startGalleryCycle() {
 
   function scheduleNext() {
     // 每隔 4–7 秒換一個格子
-    setTimeout(cycleOne, Math.random() * 3000 + 4000);
+    stopCycle();
+    resumeCycle(Math.random() * 3000 + 4000);
   }
 
-  // 初始延遲 3 秒後開始
-  setTimeout(cycleOne, 3000);
+  // 照片牆進入畫面後延遲 3 秒開始；離開畫面或切到其他分頁時暫停
+  var grid = document.getElementById('photo-grid');
+  if (grid && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function(entries) {
+      inView = entries[0].isIntersecting;
+      if (inView) resumeCycle(3000); else stopCycle();
+    }, { rootMargin: '200px 0px' }).observe(grid);
+  } else {
+    inView = true;
+    resumeCycle(3000);
+  }
+  document.addEventListener('visibilitychange', function() {
+    if (document.hidden) stopCycle(); else resumeCycle(3000);
+  });
 }
 
 /** 在 project 分頁中，自動為 img 補上拍攝者資訊 */
