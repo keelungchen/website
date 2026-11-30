@@ -1,3 +1,5 @@
 guide.html
 *.docx
 ~$*
+# Claude Code local settings (machine-specific, keep out of the public repo)
+.claude/settings.local.json

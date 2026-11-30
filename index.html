@@ -593,6 +593,74 @@
     .pub-badge.academic { background: #e8ecf4; color: #3a4a6a; }
     .pub-badge.popular { background: #fde8e0; color: #c05030; }
 
+    /* ── HONORS & AWARDS ── */
+    #awards { background: #f7f9fc; }
+    #awards .section-label .divider { background: #c9962b; }
+    .awards-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: start;
+    }
+    @media (max-width: 760px) {
+      .awards-grid { grid-template-columns: 1fr; gap: 36px; }
+    }
+    .awards-col-title {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #1B2A4A;
+      padding-bottom: 10px;
+      margin-bottom: 6px;
+      border-bottom: 2px solid #e0e8f0;
+    }
+    .awards-col-title .zh {
+      font-family: 'Noto Serif TC', serif;
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      color: #5a6a7c;
+    }
+    .award-item {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      padding: 14px 0;
+      border-bottom: 1px solid #e6ecf2;
+    }
+    .award-item:last-child { border-bottom: none; }
+    .award-year {
+      flex: 0 0 74px;
+      text-align: center;
+      white-space: nowrap;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: #8a5a00;
+      background: #fdf0d2;
+      border-radius: 20px;
+      padding: 3px 6px;
+      margin-top: 2px;
+    }
+    .award-title-en {
+      font-family: 'Playfair Display', serif;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #1B2A4A;
+      line-height: 1.45;
+      font-variant-numeric: lining-nums; /* "10th" instead of old-style "1oth" */
+    }
+    .award-title-zh {
+      font-family: 'Noto Serif TC', serif;
+      font-size: 0.8rem;
+      color: #5a6a7c;
+      margin-top: 3px;
+      line-height: 1.6;
+    }
+
     /* ── PHOTOS ── */
     #photos {
       background-image: url('images/hero_photos-coral-colony.jpg');
@@ -1111,10 +1179,10 @@
       <!-- ✏️ 文字 | 關於我 — 英文自介（左欄兩段 + 中文說明） -->
       <div class="about-col">
         <p>
-          I am a Ph.D. student at the Hawaiʻi Institute of Marine Biology (HIMB), University of Hawaiʻi at Mānoa, working under Dr. Joshua Madin in the Marine Conservation Innovation Group. My research focuses on the structural complexity and morphology of coral reefs to better understand reef health and ecosystem function. I utilise advanced metrics — including fractal dimension and circularity — integrated with deep learning models and spatial analysis tools such as ArcGIS Pro and Agisoft Metashape to quantify the intricate physical patterns of reef environments.
+          I am a Ph.D. Candidate at the Hawaiʻi Institute of Marine Biology (HIMB), University of Hawaiʻi at Mānoa, working under Dr. Joshua Madin in the Marine Conservation Innovation Group. My research focuses on the structural complexity and morphology of coral reefs to better understand reef health and ecosystem function. I utilise advanced metrics — including fractal dimension and circularity — integrated with deep learning models and spatial analysis tools such as ArcGIS Pro and Agisoft Metashape to quantify the intricate physical patterns of reef environments.
         </p>
         <p class="zh-text">
-          我目前是夏威夷大學馬諾阿分校夏威夷海洋生物研究所（HIMB）的博士生，在 Joshua Madin 博士指導下進行研究。研究聚焦於珊瑚礁的結構複雜度與形態，以深入了解礁體健康與生態系功能。我運用碎形維度、圓形度等進階指標，結合深度學習模型及 ArcGIS Pro、Agisoft Metashape 等空間分析工具，量化礁體環境的複雜物理結構。
+          我目前是夏威夷大學馬諾阿分校夏威夷海洋生物研究所（HIMB）的博士候選人，在 Joshua Madin 博士指導下進行研究。研究聚焦於珊瑚礁的結構複雜度與形態，以深入了解礁體健康與生態系功能。我運用碎形維度、圓形度等進階指標，結合深度學習模型及 ArcGIS Pro、Agisoft Metashape 等空間分析工具，量化礁體環境的複雜物理結構。
         </p>
         <!-- ✏️ 文字 | 研究關鍵字標籤：可直接增刪 <span class="about-tag"> -->
         <div class="about-tags">
@@ -1432,6 +1500,142 @@
   </div>
 </section>
 
+<!-- ── HONORS & AWARDS 獲獎與榮譽 ── -->
+<!-- ✏️ 文字 | 獲獎與榮譽：最新的放最上面；複製一個 <div class="award-item"> 區塊即可新增一筆 -->
+<section id="awards">
+  <div class="section-inner">
+    <div class="section-label fade-up">
+      <div class="en">HONORS &amp; AWARDS</div>
+      <div class="zh">獲獎與榮譽</div>
+      <div class="divider"></div>
+    </div>
+
+    <div class="awards-grid">
+      <!-- 左欄：競賽與學術獎項 -->
+      <div class="awards-col fade-up">
+        <div class="awards-col-title"><span>Awards</span><span class="zh">獎項</span></div>
+
+        <div class="award-item">
+          <div class="award-year">2026</div>
+          <div>
+            <div class="award-title-en">Elite Award, TSMC Biodiversity Scholarship and Proposal Award</div>
+            <div class="award-title-zh">台積電生物多樣性獎學金 菁英獎</div>
+          </div>
+        </div>
+
+        <div class="award-item">
+          <div class="award-year">2026</div>
+          <div>
+            <div class="award-title-en">Honorable Mention, Oral Presentation — 3rd Taiwan International Symposium on Coral Reefs</div>
+            <div class="award-title-zh">第三屆台灣國際珊瑚礁研討會 口頭報告競賽佳作</div>
+          </div>
+        </div>
+
+        <div class="award-item">
+          <div class="award-year">2025</div>
+          <div>
+            <div class="award-title-en">Second Prize, Poster Presentation — Taiwan Geosciences Assembly</div>
+            <div class="award-title-zh">台灣地球科學聯合學術研討會 海報競賽第二名</div>
+          </div>
+        </div>
+
+        <div class="award-item">
+          <div class="award-year">2020</div>
+          <div>
+            <div class="award-title-en">Dean’s Award, College of Science, National Taiwan University (Master’s thesis)</div>
+            <div class="award-title-zh">國立臺灣大學理學院院長獎（碩士論文）</div>
+          </div>
+        </div>
+
+        <div class="award-item">
+          <div class="award-year">2020</div>
+          <div>
+            <div class="award-title-en">Second Prize, Poster Presentation — 10th Taiwan Coral Reef Conference</div>
+            <div class="award-title-zh">第十屆台灣珊瑚礁研討會 海報競賽第二名</div>
+          </div>
+        </div>
+
+        <div class="award-item">
+          <div class="award-year">2019</div>
+          <div>
+            <div class="award-title-en">Second Prize, Oral Presentation — 8th Cross-Strait Coral Reef Conference</div>
+            <div class="award-title-zh">第八屆海峽兩岸珊瑚礁研討會 口頭報告第二名</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 右欄：獎學金與研究經費 -->
+      <div class="awards-col fade-up">
+        <div class="awards-col-title"><span>Scholarships &amp; Funding</span><span class="zh">獎學金與研究經費</span></div>
+
+        <div class="award-item">
+          <div class="award-year">2025–26</div>
+          <div>
+            <div class="award-title-en">Dr. Ruth D. Gates Memorial Student Support Fund</div>
+            <div class="award-title-zh">Ruth D. Gates 紀念學生研究基金</div>
+          </div>
+        </div>
+
+        <div class="award-item">
+          <div class="award-year">2025–26</div>
+          <div>
+            <div class="award-title-en">Dr. Paul Louis Jokiel Memorial Endowed Scholarship</div>
+            <div class="award-title-zh">Paul L. Jokiel 紀念獎學金</div>
+          </div>
+        </div>
+
+        <div class="award-item">
+          <div class="award-year">2025–26</div>
+          <div>
+            <div class="award-title-en">Peter Castro Graduate Student Support &amp; Research Fund</div>
+            <div class="award-title-zh">Peter Castro 研究生研究基金</div>
+          </div>
+        </div>
+
+        <div class="award-item">
+          <div class="award-year">2025</div>
+          <div>
+            <div class="award-title-en">Graduate Assistantship, Hawaiʻi Institute of Marine Biology</div>
+            <div class="award-title-zh">夏威夷海洋生物研究所 研究生助理獎助</div>
+          </div>
+        </div>
+
+        <div class="award-item">
+          <div class="award-year">2024</div>
+          <div>
+            <div class="award-title-en">Stipend, Delta Electronics Foundation</div>
+            <div class="award-title-zh">台達電子文教基金會 獎助金</div>
+          </div>
+        </div>
+
+        <div class="award-item">
+          <div class="award-year">2021</div>
+          <div>
+            <div class="award-title-en">Fellowship for Studying Abroad, Ministry of Education, Taiwan (full funding, 2022–2025)</div>
+            <div class="award-title-zh">教育部出國留學獎學金（2022–2025 全額補助）</div>
+          </div>
+        </div>
+
+        <div class="award-item">
+          <div class="award-year">2019</div>
+          <div>
+            <div class="award-title-en">Research Grant, Ocean Affairs Council, Taiwan</div>
+            <div class="award-title-zh">海洋委員會 研究補助</div>
+          </div>
+        </div>
+
+        <div class="award-item">
+          <div class="award-year">2019</div>
+          <div>
+            <div class="award-title-en">Scholarship, Kuroshio Ocean Education Foundation</div>
+            <div class="award-title-zh">黑潮海洋文教基金會 獎學金</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ── PHOTOS ── -->
 <section id="photos">
   <div class="section-inner">
@@ -1607,7 +1811,7 @@
   const navbar = document.getElementById('navbar');
   const heroEl = document.getElementById('hero');
   const heroBg = document.getElementById('heroBg');
-  const navSections = ['about','research','publications','photos','contact']
+  const navSections = ['about','research','publications','awards','photos','contact']
     .map(id => document.getElementById(id)).filter(Boolean);
   const navLinks = Array.from(document.querySelectorAll('.nav-link'));
   let scrollTicking = false;
