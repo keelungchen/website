@@ -160,3 +160,31 @@ footer a:hover { color: rgba(255,255,255,0.8); }
   .project-photo-pair { grid-template-columns: 1fr; }
   .project-photo-full img { height: 220px; }
 }
+
+/* ── 📱 手機版閱讀優化：放大小字、加深淺灰字（只影響 768px 以下，桌機不變）── */
+@media (max-width: 768px) {
+  .nav-brand .zh { font-size: 0.78rem; color: #5a6a7c; }
+  .nav-mobile-menu a .zh { font-size: 0.85rem; color: #5a6a7c; }
+  .breadcrumb { font-size: 0.78rem; color: rgba(255,255,255,0.75); }
+  .project-theme-badge { font-size: 0.72rem; }
+  .status-badge { font-size: 0.74rem; }
+  .year-badge { font-size: 0.8rem; color: rgba(255,255,255,0.85); }
+  .project-hero-title-zh { opacity: 0.9; }
+  .sidebar-label { font-size: 0.76rem; color: #1a7a6e; }
+  .sidebar-value { font-size: 0.95rem; }
+  .sidebar-value .zh-small { font-size: 0.88rem; color: #5a6a7c; }
+  .sidebar-value[style*="#e07b39"] { color: #a8521a !important; } /* 「已結束」橘色狀態字加深 */
+  .sidebar-list li { font-size: 0.92rem; }
+  .back-btn { font-size: 0.8rem; }
+  .section-h2 .zh { font-size: 0.92rem; color: #5a6a7c; }
+  .zh-para { font-size: 0.95rem; color: #4a5a6c; }
+  .zh-inline { font-size: 0.92rem; color: #5a6a7c; }
+  .project-list li { font-size: 0.98rem; }
+  .photo-caption { font-size: 0.85rem; color: #5a6a7c; }
+  .photo-credit { font-size: 0.76rem; color: #66768a; }
+  .pub-meta { font-size: 0.88rem; }
+  .pub-meta em { color: #1a7a6e; }
+  .pub-doi { font-size: 0.8rem; color: #1a7a6e; }
+  footer { font-size: 0.8rem; color: rgba(255,255,255,0.7); }
+  footer a { color: rgba(255,255,255,0.85); }
+}

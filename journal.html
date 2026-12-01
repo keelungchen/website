@@ -286,6 +286,26 @@
       .hero-content { padding: 0 24px 36px; }
       .page-wrap { padding: 40px 16px 80px; }
     }
+
+    /* ── 📱 手機版閱讀優化：放大小字、加深淺灰字（只影響 768px 以下，桌機不變）── */
+    @media (max-width: 768px) {
+      .nav-brand .zh { font-size: 0.78rem; color: #5a6a7c; }
+      .nav-mobile-menu a .zh { font-size: 0.85rem; color: #5a6a7c; }
+      .hero-content .breadcrumb { font-size: 0.78rem; color: rgba(255,255,255,0.75); }
+      .fbtn { font-size: 0.78rem; color: #4a5a6c; padding: 7px 16px; }
+      .fbtn .zh { font-size: 0.74rem; }
+      .date-block .mon { font-size: 0.72rem; opacity: 0.9; }
+      .date-block .year { font-size: 0.7rem; opacity: 0.8; }
+      .tag { font-size: 0.7rem; }
+      .card-title-zh { font-size: 0.9rem; color: #5a6a7c; }
+      .card-text { font-size: 0.98rem; }
+      .card-text .zh { font-size: 0.95rem; color: #4a5a6c; }
+      .card-location { font-size: 0.82rem; color: #5a6a7c; }
+      .card-ext-link { font-size: 0.78rem; color: #1a7a6e; }
+      .load-more-btn { font-size: 0.82rem; }
+      footer { font-size: 0.8rem; color: rgba(255,255,255,0.7); }
+      footer a { color: rgba(255,255,255,0.85); }
+    }
   </style>
 </head>
 <body>

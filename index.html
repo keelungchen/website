@@ -1084,6 +1084,65 @@
       .rtab, .ptab { padding: 10px 18px; flex-shrink: 0; }
       .social-links { flex-wrap: wrap; }
     }
+
+    /* ── 📱 手機版閱讀優化：放大小字、加深淺灰字（只影響 768px 以下的手機與平板直向，桌機不變）── */
+    @media (max-width: 768px) {
+      /* 導覽列 */
+      .nav-brand .zh { font-size: 0.78rem; color: #5a6a7c; }
+      .nav-mobile-menu a .zh { font-size: 0.85rem; color: #5a6a7c; }
+
+      /* 首頁大標（細字改一般粗細） */
+      .hero-content .hero-role { font-size: 0.88rem; font-weight: 400; opacity: 0.95; }
+      .hero-content .hero-tagline { font-size: 0.92rem; font-weight: 400; opacity: 0.92; }
+      .hero-cta { font-size: 0.8rem; }
+      .hero-scroll { font-size: 0.72rem; }
+
+      /* 各區塊標題的中文副標 */
+      .section-label .zh { font-size: 0.95rem; color: #5a6a7c; }
+      #about .section-label .zh, #photos .section-label .zh { color: rgba(255,255,255,0.82); }
+      #contact .section-label .zh { color: rgba(255,255,255,0.78); }
+
+      /* 歡迎語、關於我 */
+      #welcome .welcome-text .zh-para { font-size: 1rem; color: #4a5a6c; }
+      .about-col .zh-text { font-size: 0.98rem; color: rgba(255,255,255,0.85); }
+      .about-tag { font-size: 0.82rem; }
+      .about-col a[href$=".pdf"] { font-size: 0.82rem !important; }
+
+      /* 研究預覽卡片（原本是行內樣式，所以需要 !important） */
+      .research-preview-grid a > div:first-child > div { font-size: 0.72rem !important; }
+      .research-preview-grid a > div:first-child > div:last-child { background: rgba(8,20,42,0.7) !important; }
+      .research-preview-grid a > div:last-child > div:nth-child(2) { font-size: 0.9rem !important; color: #5a6a7c !important; }
+      .research-preview-grid a > div:last-child > div:nth-child(3) { font-size: 0.8rem !important; color: #1a7a6e !important; }
+
+      /* 發表作品 */
+      .ptab { font-size: 0.82rem; color: #5a6a7c; }
+      .ptab .zh { font-size: 0.82rem; }
+      .ptab.active { color: #c4532f; }
+      .pub-badge { font-size: 0.7rem; }
+      .pub-title-zh { font-size: 0.92rem; color: #5a6a7c; }
+      .pub-meta { font-size: 0.88rem; color: #4a5a6c; line-height: 1.7; }
+      .pub-meta em { color: #1a7a6e; }
+      .pub-link { font-size: 0.8rem; color: #1a7a6e; }
+
+      /* 獲獎與榮譽 */
+      .awards-col-title { font-size: 0.82rem; }
+      .award-year { flex-basis: 82px; font-size: 0.76rem; }
+      .award-title-zh { font-size: 0.9rem; }
+
+      /* 照片、聯絡、頁尾（深色背景上的字提高不透明度） */
+      .photo-note { font-size: 0.9rem; color: rgba(255,255,255,0.82); }
+      .contact-info .zh-text { font-size: 0.95rem; color: rgba(255,255,255,0.78); }
+      .contact-row .text span { font-size: 0.85rem !important; opacity: 0.85 !important; }
+      .social-btn { font-size: 0.8rem; color: rgba(255,255,255,0.9); }
+      .contact-cta .cta-title { font-size: 0.8rem; color: rgba(255,255,255,0.78); }
+      .contact-cta .cta-desc .zh { font-size: 0.9rem; color: rgba(255,255,255,0.72); }
+      .contact-cta .mailto-btn { font-size: 0.85rem; background: #1f8276; }
+      .contact-cta .privacy-note { font-size: 0.8rem; color: rgba(255,255,255,0.62); }
+      .contact-cta .privacy-note svg { stroke: rgba(255,255,255,0.62); }
+      .bmc-desc { font-size: 0.95rem; color: rgba(255,255,255,0.8); }
+      .bmc-desc .zh { font-size: 0.9rem; color: rgba(255,255,255,0.68); }
+      footer { font-size: 0.8rem; color: rgba(255,255,255,0.7); }
+    }
   </style>
 </head>
 <body>

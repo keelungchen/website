@@ -214,6 +214,30 @@
     footer span { margin: 0 8px; }
     footer a { color: rgba(255,255,255,0.5); }
     footer a:hover { color: rgba(255,255,255,0.8); }
+
+    /* ── 📱 手機版閱讀優化：放大小字、加深淺灰字（只影響 768px 以下，桌機不變）── */
+    @media (max-width: 768px) {
+      .nav-brand .zh { font-size: 0.78rem; color: #5a6a7c; }
+      .nav-mobile-menu a .zh { font-size: 0.85rem; color: #5a6a7c; }
+      .breadcrumb { font-size: 0.78rem; color: rgba(255,255,255,0.75); }
+      .page-hero-content .zh { opacity: 0.9; }
+      .section-intro .zh { font-size: 0.95rem; color: #4a5a6c; }
+      .filter-btn { font-size: 0.78rem; color: #4a5a6c; }
+      .filter-btn .zh { font-size: 0.74rem; }
+      .filter-btn.active { background: #1f8276; border-color: #1f8276; color: #fff; }
+      .filter-btn.active .zh { color: #fff; }
+      .status-ongoing { color: #146b60; }
+      .project-theme-badge { font-size: 0.7rem; }
+      .project-year-badge { font-size: 0.74rem; }
+      .project-status { font-size: 0.7rem; }
+      .project-title-zh { font-size: 0.9rem; color: #5a6a7c; }
+      .project-excerpt { font-size: 0.95rem; }
+      .project-excerpt .zh { font-size: 0.9rem; color: #4a5a6c; }
+      .project-year-text { font-size: 0.8rem; color: #1a7a6e; }
+      .project-link { font-size: 0.8rem; }
+      footer { font-size: 0.8rem; color: rgba(255,255,255,0.7); }
+      footer a { color: rgba(255,255,255,0.85); }
+    }
   </style>
 </head>
 <body>
