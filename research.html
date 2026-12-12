@@ -184,6 +184,7 @@
     }
     .status-ongoing { background: #d4f4ef; color: #1a7a6e; }
     .status-completed { background: #e8ecf4; color: #4a5a7a; }
+    .status-review { background: #fdf0dc; color: #9a5b13; }
     .project-title-en { font-family: 'Playfair Display', serif; font-size: 1.12rem; font-weight: 700; color: #1B2A4A; line-height: 1.4; margin-bottom: 4px; }
     .project-title-zh { font-family: 'Noto Serif TC', serif; font-size: 0.8rem; color: #7a8a9a; margin-bottom: 12px; letter-spacing: 0.06em; }
     .project-excerpt { font-size: 0.88rem; line-height: 1.8; color: #4a5a6a; flex: 1; }
@@ -227,6 +228,7 @@
       .filter-btn.active { background: #1f8276; border-color: #1f8276; color: #fff; }
       .filter-btn.active .zh { color: #fff; }
       .status-ongoing { color: #146b60; }
+      .status-review { color: #8a4f0d; }
       .project-theme-badge { font-size: 0.7rem; }
       .project-year-badge { font-size: 0.74rem; }
       .project-status { font-size: 0.7rem; }
@@ -371,6 +373,37 @@
         <div class="project-footer">
           <span class="project-year-text">2022 – Present</span>
           <a href="project-demography.html" class="project-link">
+            View Project 查看計畫
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 🖼️ 圖片 ✏️ 文字 🔗 連結 | CoralMTL（論文審稿中）：正式刊出後把狀態改成 Completed／Published -->
+    <!-- PROJECT — CoralMTL multi-task deep learning 2026 (manuscript in review) -->
+    <div class="project-card featured fade-up" data-tags="monitoring morphology">
+      <div class="project-img">
+        <img src="images/project-coralmtl_card.jpg" alt="Raw reef orthomosaic beside the coral growth-form map predicted by CoralMTL" loading="lazy" />
+        <div class="project-year-badge">2026</div>
+        <div class="badge-stack">
+          <div class="project-theme-badge theme-monitoring">3D Monitoring</div>
+          <div class="project-theme-badge theme-morphology">Morphology</div>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-meta">
+          <span class="project-status status-review">In Review · 審稿中</span>
+        </div>
+        <div class="project-title-en">CoralMTL: Coral Growth Forms and Reef Structural Complexity from a Single RGB Orthomosaic</div>
+        <div class="project-title-zh">CoralMTL：從單張 RGB 正射影像同時解析珊瑚生長型與礁體結構複雜度</div>
+        <div class="project-excerpt">
+          A multi-task deep-learning framework that maps seven coral growth forms and estimates rugosity and fractal dimension from a single RGB orthomosaic patch — 3D models are needed only for training. Using 3,200 patches from Taiwan and Hawai'i, it also shows that coral cover, rugosity and fractal dimension capture different reef states and are best read together.
+          <span class="zh">多任務深度學習框架：只需一張 RGB 正射影像切片，即可辨識七種珊瑚生長型並同時估算粗糙度與碎形維度，三維模型僅在訓練時需要。以台灣與夏威夷的 3,200 張影像切片分析，也發現珊瑚覆蓋率、粗糙度與碎形維度反映的是不同的礁體狀態，應一起解讀。</span>
+        </div>
+        <div class="project-footer">
+          <span class="project-year-text">2026 · Manuscript in review</span>
+          <a href="project-coralmtl.html" class="project-link">
             View Project 查看計畫
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </a>

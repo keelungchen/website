@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CVTZFCVZEM"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-CVTZFCVZEM');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+  <title>CoralMTL: Coral Growth Forms and Reef Structural Complexity from a Single RGB Orthomosaic — Guan-Yan Chen</title>
+  <meta name="description" content="CoralMTL, a multi-task deep-learning framework that maps seven coral growth forms and estimates rugosity and fractal dimension from a single RGB reef orthomosaic, using imagery from Taiwan and Hawaiʻi. Manuscript in review." />
+  <meta name="author" content="Guan-Yan Chen" />
+  <link rel="canonical" href="https://keelungchen.github.io/website/project-coralmtl.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Guan-Yan Chen 陳冠言" />
+  <meta property="og:title" content="CoralMTL: Coral Growth Forms and Reef Structural Complexity from a Single RGB Orthomosaic" />
+  <meta property="og:description" content="A multi-task deep-learning framework that maps seven coral growth forms and estimates rugosity and fractal dimension from a single RGB reef orthomosaic. Manuscript in review." />
+  <meta property="og:url" content="https://keelungchen.github.io/website/project-coralmtl.html" />
+  <meta property="og:image" content="https://keelungchen.github.io/website/images/project-coralmtl_card.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="CoralMTL: Coral Growth Forms and Reef Structural Complexity from a Single RGB Orthomosaic" />
+  <meta name="twitter:description" content="A multi-task deep-learning framework that maps seven coral growth forms and estimates rugosity and fractal dimension from a single RGB reef orthomosaic. Manuscript in review." />
+  <meta name="twitter:image" content="https://keelungchen.github.io/website/images/project-coralmtl_card.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&family=Noto+Serif+TC:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="project-style.css" />
+</head>
+<body>
+<nav id="navbar">
+  <div class="nav-left">
+    <a href="index.html#about" class="nav-link"><span>About</span><span class="zh">關於</span></a>
+    <a href="research.html" class="nav-link active"><span>Research</span><span class="zh">研究</span></a>
+    <a href="index.html#publications" class="nav-link"><span>Publications</span><span class="zh">發表</span></a>
+  </div>
+  <a href="index.html" class="nav-brand"><span class="en">GUAN-YAN CHEN</span><span class="zh">陳冠言</span></a>
+  <div class="nav-right">
+    <a href="journal.html" class="nav-link"><span>Journal</span><span class="zh">日誌</span></a>
+    <a href="index.html#photos" class="nav-link"><span>Photos</span><span class="zh">照片</span></a>
+    <a href="index.html#contact" class="nav-link"><span>Contact</span><span class="zh">聯絡</span></a>
+  </div>
+  <button class="nav-toggle" onclick="document.querySelector('.nav-toggle').classList.toggle('open');document.querySelector('.nav-mobile-menu').classList.toggle('open');" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="nav-mobile-menu">
+  <a href="index.html#about"><span>About</span><span class="zh">關於</span></a>
+  <a href="research.html"><span>Research</span><span class="zh">研究</span></a>
+  <a href="index.html#publications"><span>Publications</span><span class="zh">發表</span></a>
+  <a href="journal.html"><span>Journal</span><span class="zh">日誌</span></a>
+  <a href="index.html#photos"><span>Photos</span><span class="zh">照片</span></a>
+  <a href="index.html#contact"><span>Contact</span><span class="zh">聯絡</span></a>
+</div>
+
+<!-- 🖼️ 圖片 | Hero 背景圖：修改 url('...') 內的圖片路徑 -->
+<!-- ✏️ 文字 | 論文正式刊出後：把狀態改成 Published、年份改成刊出年份 -->
+<div class="project-hero" style="background-image: url('images/project-monitoring_belt-transect.jpg'); background-position: center 30%;">
+  <div class="project-hero-overlay"></div>
+  <div class="project-hero-content">
+    <div class="breadcrumb"><a href="index.html">Home</a> &nbsp;/&nbsp; <a href="research.html">Research</a> &nbsp;/&nbsp; CoralMTL</div>
+    <div class="project-theme-badge theme-monitoring">3D Monitoring</div>
+    <h1 class="project-hero-title">CoralMTL: Coral Growth Forms and Reef Structural Complexity from a Single RGB Orthomosaic</h1>
+    <p class="project-hero-title-zh">CoralMTL：從單張 RGB 正射影像同時解析珊瑚生長型與礁體結構複雜度</p>
+    <div class="project-hero-meta">
+      <span class="status-badge review">In Review · 審稿中</span>
+      <span class="year-badge">2026</span>
+    </div>
+  </div>
+</div>
+
+<div class="project-body">
+  <!-- ✏️ 文字 | 側欄資訊：狀態、年份、主題、研究地點、合作單位、方法 -->
+  <aside class="project-sidebar">
+    <div class="sidebar-block">
+      <div class="sidebar-label">Status 狀態</div>
+      <div class="sidebar-value review-text">Manuscript in review<br/>論文審稿中</div>
+    </div>
+    <div class="sidebar-block">
+      <div class="sidebar-label">Year 年份</div>
+      <div class="sidebar-value">2026</div>
+    </div>
+    <div class="sidebar-block">
+      <div class="sidebar-label">Theme 主題</div>
+      <div class="sidebar-value">Reef Monitoring &amp; Deep Learning<br/><span class="zh-small">珊瑚礁監測與深度學習</span></div>
+    </div>
+    <div class="sidebar-block">
+      <div class="sidebar-label">Study Sites 研究地點</div>
+      <div class="sidebar-value">Kenting National Park, Taiwan &amp; K&#257;ne&#699;ohe Bay, O&#699;ahu, Hawai&#699;i<br/><span class="zh-small">台灣墾丁國家公園、夏威夷歐胡島卡內奧赫灣</span></div>
+    </div>
+    <div class="sidebar-block">
+      <div class="sidebar-label">Collaboration 合作</div>
+      <ul class="sidebar-list">
+        <li>The University of Tokyo 東京大學</li>
+        <li>HIMB, University of Hawai&#699;i at M&#257;noa 夏威夷海洋生物研究所</li>
+        <li>NMMBA 國立海洋生物博物館</li>
+        <li>NSYSU 國立中山大學</li>
+        <li>University of Lisbon 里斯本大學</li>
+      </ul>
+    </div>
+    <div class="sidebar-block">
+      <div class="sidebar-label">Methods 研究方法</div>
+      <ul class="sidebar-list">
+        <li>SfM photogrammetry 運動恢復結構攝影測量</li>
+        <li>Orthomosaics &amp; DEMs (0.5 mm/pixel) 正射影像與數值高程模型</li>
+        <li>Multi-task deep learning 多任務深度學習</li>
+        <li>Growth-form semantic segmentation 生長型語意分割</li>
+        <li>Rugosity &amp; fractal dimension 粗糙度與碎形維度</li>
+        <li>Gamma GLMs 廣義線性模型</li>
+      </ul>
+    </div>
+    <a href="research.html" class="back-btn">← All Projects 所有計畫</a>
+  </aside>
+
+  <main class="project-main">
+    <section class="project-section fade-up">
+      <h2 class="section-h2"><span class="en">Overview</span><span class="zh">研究概述</span></h2>
+      <p>A reef's condition rests on two things at once: which corals are there (biological composition) and how three-dimensional the habitat is (physical structure). Yet on coral reefs the two are measured apart — growth-form composition by classifying images, and structural complexity, as rugosity (RU) and fractal dimension (FD), from 3D reconstructions. Whether one learned representation of the same imagery could carry both had not been established.</p>
+      <p class="zh-para">珊瑚礁的狀態同時取決於兩件事：有哪些珊瑚（生物組成），以及棲地有多立體（物理結構）。然而這兩者向來分開量測——生長型組成靠影像判釋，結構複雜度（粗糙度 RU 與碎形維度 FD）則需要三維重建。同一份影像能否由一個深度學習表徵同時承載這兩類資訊，過去尚無定論。</p>
+      <p>CoralMTL is a multi-task deep-learning framework built to do exactly that from a single RGB orthomosaic patch. In one forward pass it segments seven live-coral growth forms and a non-coral background while estimating RU and FD. Digital elevation models (DEMs) from SfM photogrammetry supply the structural labels during training only — once trained, the model needs nothing but RGB imagery.</p>
+      <p class="zh-para">CoralMTL 是一個多任務深度學習框架，只需一張 RGB 正射影像切片，就能在一次運算中分割七種活珊瑚生長型與非珊瑚背景，並同時估算 RU 與 FD。SfM 攝影測量產生的數值高程模型（DEM）只在訓練階段提供結構標籤；模型訓練完成後，僅需 RGB 影像即可使用。</p>
+    </section>
+
+    <!-- 🖼️ 圖片 | 論文圖：分割結果（三張並排，點圖可開原尺寸） -->
+    <figure class="project-figure fade-up">
+      <div class="figure-trio">
+        <div>
+          <a href="images/project-coralmtl_seg-rgb.jpg" target="_blank" rel="noopener"><img src="images/project-coralmtl_seg-rgb.jpg" alt="Raw RGB orthomosaic of a reef plot divided into nine sub-regions" width="445" height="445" loading="lazy" /></a>
+          <p class="figure-panel-label">(a) RGB orthomosaic · 原始正射影像</p>
+        </div>
+        <div>
+          <a href="images/project-coralmtl_seg-pred.jpg" target="_blank" rel="noopener"><img src="images/project-coralmtl_seg-pred.jpg" alt="Growth-form map predicted by CoralMTL, with predicted rugosity and fractal dimension for each sub-region" width="404" height="404" loading="lazy" /></a>
+          <p class="figure-panel-label">(b) CoralMTL prediction · 模型預測</p>
+        </div>
+        <div>
+          <a href="images/project-coralmtl_seg-gt.jpg" target="_blank" rel="noopener"><img src="images/project-coralmtl_seg-gt.jpg" alt="Hand-annotated growth-form map with DEM-derived rugosity and fractal dimension for each sub-region" width="404" height="404" loading="lazy" /></a>
+          <p class="figure-panel-label">(c) Ground truth · 人工標註</p>
+        </div>
+      </div>
+      <figcaption class="figure-caption">
+        <strong>Colony-scale growth-form segmentation.</strong> The predicted growth-form map (b) closely follows the hand-annotated reference (c). Each of the nine sub-regions is labelled with its rugosity (RU) and fractal dimension (FD): predicted by the model in (b), computed from the DEM in (c).
+        <span class="zh">珊瑚群體尺度的生長型分割：模型預測（b）與人工標註（c）高度吻合。九個子區域皆標示粗糙度（RU）與碎形維度（FD），(b) 為模型預測值，(c) 為由 DEM 計算的實測值。</span>
+      </figcaption>
+      <p class="figure-credit">Figure: Li, Chen et al. (in review) · 圖片來源：審稿中論文</p>
+    </figure>
+
+    <section class="project-section fade-up">
+      <h2 class="section-h2"><span class="en">Approach</span><span class="zh">研究方法</span></h2>
+      <ul class="project-list">
+        <li><strong>Data</strong> — Underwater SfM surveys at four reef areas, two in Kenting National Park (Taiwan) and two in K&#257;ne&#699;ohe Bay (Hawai&#699;i), covering 627.72 m² of reef. Orthomosaics and DEMs share a 0.5 mm/pixel resolution and were tiled into 3,200 patches of 512 × 512 pixels (about 25.6 × 25.6 cm), split by row so that no test patch shares a continuous reef surface with a training patch.<br/><span class="zh-inline"><strong>資料</strong>——於台灣墾丁國家公園與夏威夷卡內奧赫灣各兩個調查區進行水下 SfM 調查，共涵蓋 627.72 m² 礁體。正射影像與 DEM 解析度統一為 0.5 mm/像素，切成 3,200 張 512 × 512 像素切片（約 25.6 × 25.6 cm），並以列為單位分組，確保測試切片不與訓練切片共享連續礁面。</span></li>
+        <li><strong>Model</strong> — A shared ResNet34 encoder (UNet++ topology) feeds three task decoders: growth-form segmentation; surface normals, from which RU is derived analytically; and a four-scale height-variation curve whose log–log slope gives FD in a differentiable way.<br/><span class="zh-inline"><strong>模型</strong>——共享的 ResNet34 編碼器（UNet++ 架構）連接三個任務解碼器：生長型分割；表面法向量（由此解析推導 RU）；以及四個尺度的高度變異曲線（以 log–log 斜率可微分地求得 FD）。</span></li>
+        <li><strong>Geometry-aware modules</strong> — Geometric Discontinuity Supervision (GDS) uses surface-normal edges from the DEM to sharpen growth-form boundaries, and Geometry-Guided Attention (GGA) lets geometry features steer FD estimation.<br/><span class="zh-inline"><strong>幾何導引模組</strong>——幾何不連續監督（GDS）以 DEM 法向量的邊界訊號強化生長型邊界；幾何導引注意力（GGA）以幾何特徵引導 FD 估算。</span></li>
+        <li><strong>Ecological checks</strong> — Beyond pixel accuracy, Gamma GLMs test whether the predictions keep the growth-form–complexity relationships found in the reference data, and the reference data are checked for redundancy among coral cover, RU and FD.<br/><span class="zh-inline"><strong>生態檢驗</strong>——除了像素準確度，也以 Gamma 廣義線性模型檢驗預測是否保留生長型與結構複雜度的關係，並檢查實測資料中珊瑚覆蓋率、RU 與 FD 是否彼此冗餘。</span></li>
+      </ul>
+    </section>
+
+    <!-- 🖼️ 圖片 | 論文圖：模型架構 -->
+    <figure class="project-figure fade-up">
+      <a href="images/project-coralmtl_framework.jpg" target="_blank" rel="noopener"><img src="images/project-coralmtl_framework.jpg" alt="CoralMTL architecture: a shared ResNet34 encoder feeding segmentation, geometry and fractal-dimension decoders, with GDS and GGA modules" width="1261" height="562" loading="lazy" /></a>
+      <figcaption class="figure-caption">
+        <strong>The CoralMTL framework.</strong> A shared encoder feeds three decoders — growth-form segmentation, surface-normal (geometry) reconstruction and fractal-dimension estimation. GDS and GGA bring geometric cues into the segmentation and FD branches; the DEM is used only as training-time supervision.
+        <span class="zh">CoralMTL 架構：共享編碼器連接三個解碼器——生長型分割、表面法向量（幾何）重建與碎形維度估算。GDS 與 GGA 分別將幾何資訊導入分割與 FD 分支；DEM 僅在訓練階段作為監督資料。</span>
+      </figcaption>
+      <p class="figure-credit">Figure: Li, Chen et al. (in review) · 圖片來源：審稿中論文</p>
+    </figure>
+
+    <section class="project-section fade-up">
+      <h2 class="section-h2"><span class="en">Key Findings</span><span class="zh">主要發現</span></h2>
+      <ul class="project-list">
+        <li><strong>Accurate on all three outputs</strong> — eight-class mIoU 0.817, RU R² 0.879 and FD R² 0.518. Segmentation is within 0.005 of the strongest single-task model (U-Net++, 0.822) and ahead of the Transformer and SAM-LoRA baselines.<br/><span class="zh-inline"><strong>三項輸出皆準確</strong>——八類別 mIoU 0.817，RU R² 0.879，FD R² 0.518；分割表現與最佳單任務模型（U-Net++，0.822）僅差 0.005，並優於 Transformer 與 SAM-LoRA 等模型。</span></li>
+        <li><strong>Complementary modules, small cost of sharing</strong> — GDS mainly improves segmentation and RU, while GGA mainly improves FD. The full model stays within 0.01 of the best single-purpose configuration on every output.<br/><span class="zh-inline"><strong>模組互補、共享代價小</strong>——GDS 主要提升分割與 RU，GGA 主要提升 FD；完整模型在每一項輸出上與最佳單一配置的差距都小於 0.01。</span></li>
+        <li><strong>Ecological relationships preserved</strong> — For all 14 growth-form × metric combinations, Gamma GLM slopes from the model outputs point the same way as in the reference data: branching corals raise both FD and RU, massive corals lower FD, and corymbose corals raise FD but lower RU.<br/><span class="zh-inline"><strong>保留生態關係</strong>——14 組「生長型 × 指標」組合中，模型輸出的 Gamma GLM 斜率方向全部與實測資料一致：分枝型珊瑚同時提高 FD 與 RU，團塊型降低 FD，繖房型則提高 FD 但降低 RU。</span></li>
+        <li><strong>Cover, RU and FD are non-redundant</strong> — In the reference data, RU and FD were uncorrelated (Spearman ρ = 0.02), coral cover was only weakly related to either (|ρ| ≤ 0.15), and all eight high/low combinations occurred. At low coral cover, complex structure alone cannot say whether the complexity comes from live coral or non-coral background; growth-form composition resolves it.<br/><span class="zh-inline"><strong>覆蓋率、RU 與 FD 彼此非冗餘</strong>——實測資料中 RU 與 FD 幾乎無相關（Spearman ρ = 0.02），珊瑚覆蓋率與兩者也僅有微弱關聯（|ρ| ≤ 0.15），八種高／低組合全部存在。在覆蓋率低但結構複雜的區域，單看結構無法分辨複雜度來自活珊瑚還是非珊瑚背景，必須搭配生長型組成才能判讀。</span></li>
+      </ul>
+    </section>
+
+    <!-- 🖼️ 圖片 | 論文圖：八種礁體狀態 -->
+    <figure class="project-figure fade-up">
+      <a href="images/project-coralmtl_reef-states.jpg" target="_blank" rel="noopener"><img src="images/project-coralmtl_reef-states.jpg" alt="Eight example reef patches arranged by high or low coral cover, rugosity and fractal dimension, each labelled with its values" width="1368" height="770" loading="lazy" /></a>
+      <figcaption class="figure-caption">
+        <strong>Eight distinct reef states.</strong> Splitting patches by coral cover (≥ / &lt; 50%) and by RU and FD (above / below their medians) gives eight combinations, and all of them occur. Each panel shows a representative patch with its measured values: no single quantity stands in for the others.
+        <span class="zh">八種不同的礁體狀態：依珊瑚覆蓋率（≥ / &lt; 50%）以及 RU、FD 是否高於中位數分組，可得八種組合，且全部都實際存在。每格為一個代表性切片及其實測值——沒有任何單一指標能取代其他指標。</span>
+      </figcaption>
+      <p class="figure-credit">Figure: Li, Chen et al. (in review) · 圖片來源：審稿中論文</p>
+    </figure>
+
+    <section class="project-section fade-up">
+      <h2 class="section-h2"><span class="en">Why It Matters</span><span class="zh">研究意義</span></h2>
+      <p>Returning composition and complexity for the same pixels lets reef imagery be read as a coupled biological–structural state, rather than as coral cover or complexity alone. For monitoring, that means checking whether a recovery in coral cover is matched by a recovery in habitat structure, and telling whether a degraded reef mainly lacks live coral (pointing to larval recruitment or outplanting) or lacks structure (pointing to structural enhancement).</p>
+      <p class="zh-para">對同一批像素同時給出生物組成與結構複雜度，讓礁體影像可以被解讀為「生物—結構」耦合的狀態，而不只是覆蓋率或複雜度的單一數值。應用在監測上，可以檢視珊瑚覆蓋率的恢復是否伴隨棲地結構的恢復，也能分辨退化礁體主要缺少的是活珊瑚（可優先考慮幼生補充或珊瑚移植），還是結構（可考慮結構強化）。</p>
+      <p>Because the model needs only RGB imagery once trained, it could also open a route to structural information in image archives that have no 3D data. The current results come from four sites that were all represented in training, so testing transfer to new reefs and regions is the next step.</p>
+      <p class="zh-para">由於模型訓練完成後只需 RGB 影像，這個方法也可能為缺乏三維資料的歷史影像檔案，提供回溯分析礁體結構的途徑。目前的結果來自訓練時已涵蓋的四個調查區，下一步將測試模型在新礁區與新地區的適用性。</p>
+    </section>
+
+    <section class="project-section fade-up">
+      <h2 class="section-h2"><span class="en">Manuscript</span><span class="zh">論文資訊</span></h2>
+      <!-- ✏️ 文字 🔗 連結 | 正式刊出後：補上期刊名稱、卷期，並把 pub-note 換成 <a class="pub-doi"> DOI 連結 -->
+      <div class="related-pub">
+        <div class="pub-title">Coral growth-form composition and habitat structural complexity from one shared representation: multi-task learning on a single RGB reef orthomosaic</div>
+        <div class="pub-meta">Li, B., <strong>Chen, G.K.</strong>, Wang, J., Madin, J.S., Schiettekatte, N.M.D., Fan, T.-Y., McRae, C.J., &amp; Mizuno, K. (in review).</div>
+        <div class="pub-note">Full text will be linked here once published. · 正式刊出後將於此提供全文連結。</div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span><a href="research.html">← Back to Research 回到研究計畫</a></span>
+  <span>·</span>
+  <span>© 2026 Guan-Yan Chen 陳冠言</span>
+</footer>
+<script>
+  window.addEventListener('scroll', () => { document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50); });
+  const obs = new IntersectionObserver((entries) => { entries.forEach((e,i) => { if(e.isIntersecting){ setTimeout(()=>e.target.classList.add('visible'), i*100); obs.unobserve(e.target); } }); }, {threshold:0.1});
+  document.querySelectorAll('.fade-up').forEach(el => obs.observe(el));
+</script>
+
+<!-- Image Fallback -->
+<script>
+(function imgFallbackBg() {
+  function checkBg(localSrc, fallbackSrc, cssSelector) {
+    var probe = new Image();
+    probe.onerror = function () {
+      document.querySelectorAll(cssSelector).forEach(function (el) {
+        el.style.backgroundImage = "url('" + fallbackSrc + "')";
+      });
+    };
+    probe.src = localSrc;
+  }
+  document.addEventListener('DOMContentLoaded', function () {
+    checkBg('images/project-monitoring_belt-transect.jpg','https://images.unsplash.com/photo-1518020382113-a7e8fc38eac9?w=1800&q=85&auto=format&fit=crop', '.project-hero');
+  });
+})();
+</script>
+
+<script src="photo-registry.js"></script>
+<script>document.addEventListener('DOMContentLoaded', applyProjectCaptions);</script>
+</body>
+</html>
